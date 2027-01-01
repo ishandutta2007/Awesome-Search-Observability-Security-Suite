@@ -1,6 +1,6 @@
 # Awesome-Search-Observability-Security-Suite
 
-# Top Search, Observability & Security Suite Ecosystem
+## Top Search, Observability & Security Suite Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Unified Telemetry Platforms, Security Analytics & Self-Hosted Observability Stacks*  
