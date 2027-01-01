@@ -50,37 +50,37 @@ The global search, observability, and security analytics (SIEM/SOAR) market is e
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Elasticsearch (open source)](https://github.com/elastic/elasticsearch)** [![GitHub stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
+- **[Elasticsearch (open source)](https://github.com/elastic/elasticsearch)** [![GitHub_Stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
   **Distributed search and analytics engine**—**triple-licensed** (**SSPL 1.0, AGPLv3, and Elastic License 2.0** since version 8.16) [citation:6][citation:15]. **AGPLv3 is OSI-approved** for free portions of source code, while advanced management, security, and ML features remain under Elastic subscriptions [citation:7]. **Best for**: teams wanting the most feature-complete search DSL with an OSI-approved licensing option [citation:6][citation:7].
 
-- **[Grafana OSS](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana OSS](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   **Open-source visualization and observability dashboarding layer**—the foundation beneath Grafana Cloud [citation:13]. Supports Prometheus, Loki, Tempo, Elasticsearch, OpenSearch, and dozens of data sources. **Best for**: teams wanting complete control over where telemetry lives without vendor lock-in.
 
-- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
   **CNCF-graduated metrics collection, time-series database, and alerting toolkit**—the de facto standard for Kubernetes and cloud-native infrastructure monitoring. **Best for**: high-reliability metrics and alerting—accepting that logs and traces require companion backends.
 
-- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   **High-performance columnar OLAP database**—increasingly used as the storage engine powering modern observability and security analytics platforms (including SigNoz and custom log/trace pipelines). **Best for**: teams building ultra-fast, petabyte-scale telemetry and log analytics backends.
 
-- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
+- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub_Stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
   **OpenTelemetry-native all-in-one observability platform**—logs, metrics, traces, and exceptions in one ClickHouse-backed store [citation:9]. **License**: **Open core** (main repo Apache-2.0, `ee/` directory proprietary) [citation:9]. **Deployment**: requires 5 services (app, ingester, ClickHouse, keeper, PostgreSQL) [citation:5]. **Best for**: teams wanting a unified OTel-native self-hosted Datadog alternative [citation:9].
 
-- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
   **Horizontally scalable, multi-tenant log aggregation system**—inspired by Prometheus, indexing only metadata labels rather than full-text log lines for cost efficiency [citation:8]. **Best for**: Kubernetes and Grafana-standardized teams wanting low-cost log storage.
 
-- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub_Stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
   **Single-binary observability platform in Rust**—logs, metrics, traces, RUM, dashboards, alerts, pipelines, and AI/LLM observability in a **180 MB Docker image** [citation:5][citation:14]. Uses **Parquet columnar storage** with claimed **140× lower storage cost than Elasticsearch** [citation:14]. **License**: **AGPL-3.0** [citation:5]. **Best for**: teams wanting a self-hosted Datadog/Splunk alternative with dramatically lower storage costs [citation:5][citation:14].
 
-- **[Jaeger](https://github.com/jaegertracing/jaeger)** [![GitHub stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers)  
+- **[Jaeger](https://github.com/jaegertracing/jaeger)** [![GitHub_Stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers)  
   **CNCF-graduated distributed tracing platform**—used for monitoring and troubleshooting microservices-based distributed systems with native OpenTelemetry support. **Best for**: teams needing dedicated, battle-tested distributed tracing.
 
-- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub_Stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
   **Fast, cost-effective time-series database and monitoring solution**—drop-in Prometheus-compatible long-term storage with significantly lower RAM and disk footprint. **Best for**: high-cardinality metrics at scale.
 
-- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   **Open-source unified XDR and SIEM platform**—provides endpoint security, threat detection, compliance, and log analytics with OpenSearch/Elasticsearch integration. **Best for**: teams needing an open-source Splunk ES / SIEM alternative.
 
-- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
   **Community-driven search and analytics suite**—**Apache 2.0** licensed, forked from Elasticsearch 7.10.2 [citation:7]. Security, alerting, anomaly detection, cross-cluster replication, and searchable snapshots are included free [citation:7]. **Best for**: teams requiring strict Apache 2.0 open-source licensing with Elasticsearch-compatible query DSL [citation:7].
 
 **Frameworks for building custom systems**: For a **single-binary observability platform with dramatically lower storage costs**, **OpenObserve** provides logs, metrics, traces, RUM, and alerts in a 180 MB Rust image—claiming 140× lower storage cost than Elasticsearch [citation:5][citation:14]. For **OpenTelemetry-native APM with ClickHouse backing**, **SigNoz** provides unified traces, metrics, and logs—accepting multi-service deployment [citation:5][citation:9]. For **strict Apache 2.0 search and analytics**, **OpenSearch** provides Elasticsearch-compatible query DSL with free security and alerting [citation:7]. For **the most feature-complete search engine with OSI-approved licensing**, **Elasticsearch** offers AGPLv3 alongside SSPL and Elastic License [citation:6][citation:15]. **No open-source project matches Splunk's mature SIEM content ecosystem** or **Datadog's broad product range and AI roadmap**—those are commercial platform capabilities [citation:1][citation:2].
@@ -121,3 +121,12 @@ Let's make suite choices more open, licensing-aware, and honestly scoped.
 Thank you for exploring and contributing to this repository! If you found this curated list helpful, please **star**, **fork**, and **share** it with your team.
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink?style=for-the-badge&logo=github)](https://github.com/sponsors/ishandutta2007) — [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Search-Observability-Security-Suite&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Search-Observability-Security-Suite_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Search-Observability-Security-Suite_growth.svg">
+  </picture>
+</a>
